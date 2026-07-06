@@ -27,7 +27,8 @@ Dewy is a small droplet-shaped character that floats on top of your desktop whil
 
 ## 📸 Preview
 
-*(Add a screenshot or a short screen-recording GIF of Dewy here once you've got one — drag it into this README on GitHub and it'll render automatically.)*
+
+<img width="385" height="456" alt="Screenshot 2026-07-06 140845" src="https://github.com/user-attachments/assets/ffdd3e7c-e3f5-4ea7-ad1c-c505512a856d" />
 
 ## 🚀 Getting Started
 
@@ -38,8 +39,8 @@ Dewy is a small droplet-shaped character that floats on top of your desktop whil
 ### Installation
 
 ```bash
-git clone https://github.com/<your-username>/dewy-water-buddy.git
-cd dewy-water-buddy
+git clone https://github.com/Ankit3347/water-buddy.git
+cd water-buddy
 npm install
 ```
 
@@ -120,7 +121,7 @@ MIT — do whatever you'd like with it.
 
 ## 🙏 Credits
 
-Designed and built by **[Your Name]**, with the character animation, Electron architecture, and this documentation created in collaboration with **[Claude](https://claude.ai)** (Anthropic).
+Designed and built by **ankit prajapati**, with the character animation, Electron architecture, and this documentation created in collaboration with **[Claude](https://claude.ai)** (Anthropic).
 
 ---
 
