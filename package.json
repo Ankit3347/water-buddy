@@ -1,0 +1,24 @@
+{
+  "name": "dewy-water-buddy",
+  "version": "1.0.0",
+  "description": "Dewy — a cute floating desktop water reminder buddy",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "author": "You",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.dewy.waterbuddy",
+    "productName": "Dewy",
+    "files": ["main.js", "preload.js", "renderer/**/*", "assets/**/*"],
+    "mac": { "icon": "assets/icon.png", "category": "public.app-category.utilities" },
+    "win": { "icon": "assets/icon.png", "target": "nsis" },
+    "linux": { "icon": "assets/icon.png", "target": "AppImage" }
+  }
+}
