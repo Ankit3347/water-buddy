@@ -115,9 +115,6 @@ dewy-water-buddy/
 
 Contributions and ideas are welcome — feel free to open an issue or a pull request.
 
-## 📝 License
-
-MIT — do whatever you'd like with it.
 
 ## 🙏 Credits
 
