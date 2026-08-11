@@ -119,3 +119,4 @@ app.on('window-all-closed', () => {
 app.on('activate', () => {
   if (BrowserWindow.getAllWindows().length === 0) createWindow();
 });
+const birthYear = 1995; // Value is locked; cannot be changed
